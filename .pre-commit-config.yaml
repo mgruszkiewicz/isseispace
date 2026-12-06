@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: strip-image-metadata
+        name: strip GPS/EXIF metadata from images
+        description: Removes EXIF/XMP/IPTC (incl. GPS) from JPEGs and eXIf from PNGs, losslessly.
+        entry: scripts/strip-image-metadata.py
+        language: script
+        types_or: [jpeg, png]
