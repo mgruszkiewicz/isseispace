@@ -30,7 +30,7 @@ So it was never a powerhouse, but it is more than enough for books.
 
 ### Do you even need to?
 
-Probably not, and it is worth saying that up front. If all you want is to read books, an old Kindle works perfectly fine without any jailbreak. The stock firmware doesn't open epub files, but that is easy to work around: convert the book on your computer (for example with [Calibre](https://calibre-ebook.com)) to a format Kindle understands, such as azw3, and copy it over USB.
+Probably not. If all you want is to read books, an old Kindle works perfectly fine without any jailbreak. The stock firmware doesn't open epub files, but that is easy to work around: convert the book on your computer (for example with [Calibre](https://calibre-ebook.com)) to a format Kindle understands, such as azw3, and copy it over USB.
 
 I did it anyway, for two reasons. First, I simply like tinkering with hardware, and a jailbreak lets me run my own scripts on a device that runs Linux under the hood. Second, I had other uses in mind for the Kindle than just reading books (more about that in the summary), and those need custom software. Reading books alone is something it does out of the box.
 
@@ -58,9 +58,9 @@ Here is the short version of what I did (check the writeup for the exact file na
 
 So the whole chain is: downgrade, jailbreak, upgrade, hotfix. The jailbreak cannot be installed directly on 5.6, which is why the detour through 5.4.4 is needed.
 
-Two warnings from the writeup that are worth repeating:
+Two things to watch out for:
 
-- **Do not factory reset the Kindle.** Because of Amazon ending support for the old devices, after a reset you will not be able to register it again - this might be a big deal if you have any books purchased via Amazon.
+- Do not factory reset the Kindle. Because of Amazon ending support for the old devices, after a reset you will not be able to register it again - this might be a big deal if you have any books purchased via Amazon.
 - If the Kindle only charges and doesn't show up as a drive on your computer, try a different Micro-USB cable - many of them are charge-only.
 
 ## What are KUAL, KOReader and kterm
@@ -79,9 +79,9 @@ As I can't log in to an Amazon account on that device, and I didn't want to both
 
 My main issue was that it was pretty confusing at first how to actually install any of this. Most sources just give you a `.zip` and expect you to know the *common knowledge* of what to do with it, and I didn't. On newer Kindles there is also the `kpm` package manager, but it is not available on mine, so everything is manual.
 
-The good news is that it is much simpler than it looks - there is no installer. You just copy files over USB, and the Kindle picks them up. You need a jailbroken Kindle first (with the hotfix applied, if you are on the newest firmware).
+There is no installer - you just copy files over USB, and the Kindle picks them up.
 
-Two rules are all you need to know:
+There are two kinds of files to copy:
 
 - **KUAL itself** is a single `.azw2` file (`KUAL-KDK-2.0.azw2`, inside the KUAL `.tar.xz` downloaded from MobileRead). The archive contains a few more files, but this is the only one I needed. Copy it into the `documents/` folder. After you eject the Kindle, it shows up in the library as a book called *Kindle Launcher*. Opening it starts KUAL.
 - **Everything else** (KOReader, kterm, other apps) is distributed as a `.zip`, and this is where it gets confusing, because the zips are **not consistent**. KUAL shows everything that sits in `extensions/<app name>/` on the Kindle, so the goal is always to end up with such a folder. Depending on the package:
@@ -99,7 +99,7 @@ So in practice:
 5. Copy your books (epub, PDF, etc.) to the `documents/` folder - or any other folder, as KOReader has its own file browser and doesn't care where they are.
 6. Eject the Kindle properly, open *Kindle Launcher* from the library, and KOReader and kterm should be in the KUAL menu. KOReader comes with a few entries there, such as *Start KOReader* and *Start KOReader (no framework)* - more about the difference below.
 
-If an app doesn't show up in KUAL, the usual cause is a wrong folder layout, for example an extra directory level, such as `extensions/koreader-v2025/extensions/koreader`. A mistake I would expect here is putting kterm's folder in the root instead of in `extensions/`. The app's entry must be directly at `extensions/<name>/` (with its `menu.json` and `config.xml` inside). Reopening KUAL after copying the files helps too.
+If an app doesn't show up in KUAL, check the folder layout: the app's entry must be directly at `extensions/<name>/` (with its `menu.json` and `config.xml` inside). It won't work one directory deeper, such as `extensions/koreader-v2025/extensions/koreader`, nor in the root of the Kindle. Reopening KUAL after copying the files helps too.
 
 This is also how you update things later: copy the new zip over the old files.
 
@@ -147,7 +147,7 @@ The funny thing is that sometimes a replacement battery or a case might cost nea
 
 ## Summary
 
-Was it worth it? I would say yes. For $20 I got a device that does exactly what I wanted, and so far I'm happy with it - the jailbreak was a bit of a puzzle, but now everything just works and I enjoy reading on it.
+I would say it was worth it. For $20 I got a device that does exactly what I wanted, and so far I'm happy with it - the jailbreak was a bit of a puzzle, but now everything just works and I enjoy reading on it.
 
 As for my original problem, the eye strain: it is hard to say after such a short time, but my impression is that my eyes don't get tired as quickly as they do when reading on the phone.
 
