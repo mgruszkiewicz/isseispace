@@ -28,6 +28,16 @@ So it was never a powerhouse, but it is more than enough for books.
 
 ## Figuring out how to jailbreak it
 
+### Do you even need to?
+
+Probably not, and it is worth saying that up front. If all you want is to read books, an old Kindle works perfectly fine without any jailbreak. The stock firmware doesn't open epub files, but that is easy to work around: convert the book on your computer (for example with [Calibre](https://calibre-ebook.com)) to a format Kindle understands, such as azw3, and copy it over USB.
+
+I did it anyway, for two reasons. First, I simply like tinkering with hardware, and a jailbreak lets me run my own scripts on a device that runs Linux under the hood. Second, I had other uses in mind for the Kindle than just reading books (more about that in the summary), and those need custom software. Reading books alone is something it does out of the box.
+
+So treat everything below as the "I want to play with it" path and not a requirement, even for a device without Amazon support.
+
+### The jailbreak itself
+
 After receiving it, I pretty much immediately went to [kindlemodding](https://kindlemodding.org) to check which jailbreak method I should use for my device. On the OS version that the device arrived with (5.1.1), there were no available jailbreaks, but I noticed that for the latest OS version (5.6.1.1) there are jailbreak methods called WinterBreak and its newer version, WinterBreak 2 (the second one doesn't need the Kindle to be registered to an Amazon account). However, I encountered two problems:
 
 1. The original WinterBreak exploit seems to require an activated Kindle registered to an Amazon account. However, it is not possible to log in to Amazon on such an old device - they blocked logging in on the oldest devices. So if you bought any books on Amazon, sorry, but you cannot use your otherwise perfectly working reader, buy a new one :)
