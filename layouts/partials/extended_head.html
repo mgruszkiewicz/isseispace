@@ -5,6 +5,20 @@
     max-width: min(1200px, 100%);
   }
 
+  /* Cover image: fill the whole column (theme leaves it at its natural 800px) */
+  .post-cover {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+  }
+
+  /* Images in the "table with caption" markdown trick: center them in the cell */
+  .post-content table img {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
   /* Click-to-enlarge images */
   .post-content img {
     cursor: zoom-in;
